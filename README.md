@@ -1,1 +1,4 @@
-# duarte-verissimo-22303434
+Duarte Veríssimo
+a22303434
+admin
+duarte764
